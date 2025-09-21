@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App — Frontend Only</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="top">
+      <h1>Weather Checker</h1>
+      <div class="controls">
+        <button id="unitToggle" class="toggle">°C</button>
+      </div>
+    </header>
+
+    <div class="search-row">
+      <input id="locationInput" type="text" placeholder="Enter city (e.g. Bhopal or London)" aria-label="location"/>
+      <button id="getBtn">Get Weather</button>
+    </div>
+
+    <div id="resultArea" aria-live="polite"></div>
+
+    <h2 class="forecast-title">3-day Forecast</h2>
+    <div id="forecastContainer" class="forecast-grid" aria-live="polite"></div>
+
+    <div class="tip">
+      Tip: Run on local server if CORS errors occur.
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
